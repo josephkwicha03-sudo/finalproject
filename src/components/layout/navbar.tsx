@@ -12,14 +12,6 @@ import { ThemeToggle } from "@/components/theme-toggle";
 const linkBase =
   "relative py-1 text-[13px] font-semibold uppercase tracking-[0.12em] text-white/85 transition-colors hover:text-steel focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
 
-// Monogram from the full name, for example "Joseph Baya Kwicha" becomes "JK".
-const initials = PROFILE.name
-  .split(" ")
-  .filter(Boolean)
-  .map((part, i, all) => (i === 0 || i === all.length - 1 ? part[0] : ""))
-  .join("")
-  .toUpperCase();
-
 // Pages whose first section sits behind the transparent header. About and Experience start on light bands, so their headers stay solid.
 const OVER_HERO = ["/", "/projects", "/contact"];
 
@@ -75,9 +67,14 @@ export function Navbar() {
         <Link
           href="/"
           aria-label={`${PROFILE.name}, home`}
-          className="grid h-11 w-11 place-items-center rounded-full border-2 border-steel font-serif text-base font-semibold tracking-wide text-steel transition-colors hover:bg-steel hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="group relative grid h-12 w-12 place-items-center overflow-hidden rounded-xl border border-steel/60 bg-navy-deep shadow-[0_0_18px_rgba(151,201,210,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:border-steel hover:shadow-[0_0_22px_rgba(151,201,210,0.32)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          {initials}
+          <span aria-hidden className="absolute inset-1 rounded-lg border border-white/10" />
+          <span aria-hidden className="absolute left-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-steel shadow-[0_0_8px_rgba(151,201,210,0.9)]" />
+          <span aria-hidden className="absolute bottom-1.5 right-1.5 h-px w-3 bg-steel/70" />
+          <span className="relative font-mono text-[13px] font-bold tracking-[-0.12em] text-steel">
+            JBK
+          </span>
         </Link>
 
         <div className="hidden items-center gap-6 md:flex">

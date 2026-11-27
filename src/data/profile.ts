@@ -4,25 +4,25 @@ export const PROFILE = {
   name: "Joseph Baya Kwicha",
   photo: "/images/profile.jpg",
   degree: "Bachelor of Science in Computer Science, Laikipia University",
-  tagline: "Graphic Designer • Founder of BayionTech",
-  headline: ["Your partner in", "brand and digital design"],
+  tagline: "Software Developer • Founder of BayionTech",
+  headline: ["Turning ideas into", "software that works"],
   summary:
-    "I design clean, impactful visuals that help brands, businesses and individuals communicate best. As a Computer Science student and founder of BayionTech, I turn technical foundations into visual identities and digital experiences.",
+    "I build practical digital solutions with clean logic and thoughtful presentation. From early concepts to working products, I turn challenges into useful, memorable experiences.",
   stats: [
     { value: "2023", label: "Studying Computer Science since" },
-    { value: "3", label: "Core disciplines: software, design, content" },
-    { value: "1", label: "Business founded: BayionTech" },
+    { value: "Always", label: "Learning, testing and building" },
+    { value: "BayionTech", label: "Building ideas into products" },
   ],
   availability: {
-    title: "Looking for a designer?",
-    text: "Open to studio residencies, cross-disciplinary partnerships and project-based commissions.",
+    title: "Building something useful?",
+    text: "Open to software projects, collaborations and opportunities to solve real problems.",
   },
   about: {
     eyebrow: "About me",
-    heading: "Technology meets art",
+    heading: "Curious mind. Practical builder.",
     paragraphs: [
-      "I work at the intersection of technology and art. As a Computer Science student I build logical, structured, user-centric foundations.",
-      "As a graphic designer and founder of BayionTech, I turn those foundations into visual identities and digital experiences. My dual background suits both creative agencies and tech teams. Outside my studies I enjoy football, co-curricular activities and technology research.",
+      "My focus is software: understanding a problem, shaping a clear solution and building it with care.",
+      "Alongside my Computer Science studies, I explore ideas through BayionTech and real-world projects. I also apply visual design where it adds clarity, while staying primarily focused on software and product development.",
     ],
     trust: "Computer Science student, Laikipia University",
     highlights: [
@@ -41,8 +41,8 @@ export const PROFILE = {
     ],
   },
   goals: [
-    "PLACEHOLDER: a goal for your design work",
-    "PLACEHOLDER: a goal for your software development work",
+    "Build scalable, practical software solutions that solve real problems.",
+    "Grow into a versatile software professional through continuous learning and meaningful projects.",
   ],
   email: "josephkwicha03@gmail.com",
   phone: "0794892227",

@@ -11,7 +11,7 @@ export function Insights() {
         id="insights-title"
         eyebrow="Insights"
         title="Insights & thoughts"
-        description="Notes on design, campus work and where visual design is heading."
+        description="Notes on building software, solving problems and learning in public."
       />
       <div className="grid gap-6 md:grid-cols-2">
         {BLOG_POSTS.map((post) => (

@@ -4,14 +4,9 @@ import { BookOpen, Code2, Megaphone, Palette, type LucideIcon } from "lucide-rea
 // Four areas of work, written from the descriptions already on the site (projects and skills).
 const services: { icon: LucideIcon; title: string; text: string }[] = [
   {
-    icon: Palette,
-    title: "Graphic design",
-    text: "Posters, infographics, brand identity and video editing for clients and campus events.",
-  },
-  {
     icon: Code2,
     title: "Software development",
-    text: "Web and app development with HTML, CSS, JavaScript and Python, built on Computer Science foundations.",
+    text: "Web and application development grounded in Computer Science and practical problem solving.",
   },
   {
     icon: Megaphone,
@@ -23,6 +18,11 @@ const services: { icon: LucideIcon; title: string; text: string }[] = [
     title: "Digital commerce",
     text: "Online book reviews and discussions, and a platform for selling digital books.",
   },
+  {
+    icon: Palette,
+    title: "Visual design",
+    text: "Supporting software and brands with clear visuals, layouts and brand presentation.",
+  },
 ];
 
 export function Services() {
@@ -32,7 +32,7 @@ export function Services() {
         <header className="mx-auto mb-14 max-w-2xl text-center">
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.18em] text-cta">What I offer</p>
           <h2 id="services-title" className="font-serif text-3xl font-medium leading-tight md:text-5xl">
-            Graphic design and software, <span className="italic text-cta">working together</span>
+            Software ideas shaped into <span className="italic text-cta">working solutions</span>
           </h2>
         </header>
 

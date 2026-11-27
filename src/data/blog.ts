@@ -11,48 +11,32 @@ export type BlogPost = {
 
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
-    title: "My Creative Journey",
-    subtitle: "Beyond the Grid: How a Campus Problem Launched My Design Career",
+    title: "My Development Journey",
+    subtitle: "From curiosity to building solutions that serve real people",
     date: "2026-06-10",
     blocks: [
       {
         type: "p",
-        text: "In September 2023, I entered campus as a first-year student and immediately noticed that student club posters were chaotic and failing to connect. Driven by a desire to fix this visual gap—and a practical need for pocket money—I began designing campus announcements.",
+        text: "Every meaningful build starts with a question: what could work better? That question pushed me to explore technology, learn by doing and turn ideas into practical digital experiences.",
       },
       {
         type: "p",
-        text: "The true turning point came when I mentored under Peterson Gachii in the Christian Union, who introduced me to professional standards. By reverse-engineering workflows and conducting late-night research, I treated every club poster as a high-stakes design brief to master typography, balance, and color theory.",
-      },
-      {
-        type: "p",
-        text: "What began as a student hustle quickly transformed into a deep obsession with visual strategy. Now in my third year, I have evolved those early campus experiments into a professional graphic design practice. I have shifted from simply making layouts look pretty to building cohesive, intentional visual systems that demand attention and deliver measurable results for clients.",
+        text: "My journey is still unfolding through Computer Science studies, independent projects and BayionTech. I am less interested in simply adding features and more interested in building software that feels clear, useful and dependable.",
       },
     ],
   },
   {
-    title: "Design Thinking",
-    subtitle: "Why Boring Minimalism is Officially Dead",
+    title: "Building With Intention",
+    subtitle: "The principles behind useful software",
     date: "2026-06-08",
     blocks: [
       {
         type: "p",
-        text: "The Shift: For the past ten years, corporate graphic design felt incredibly safe and predictable. Every brand used the exact same clean geometric fonts, massive white spaces, and flat, muted colors. It was the peak of boredom minimalism. But as we look at the current creative landscape, the design world is finally fighting back.",
+        text: "Good software is more than code that runs. It starts with understanding people, identifying the real problem and choosing the simplest approach that can create lasting value.",
       },
       {
         type: "p",
-        text: "The Trend: We are currently witnessing a massive rise in Expressive Maximalism and Retro-Futurism. Brands are completely abandoning safe layouts in favor of:",
-      },
-      {
-        type: "list",
-        items: [
-          "Heavy, distorted typography that pushes the boundaries of legibility.",
-          "Gritty, analog textures that make digital screens feel tactile and human.",
-          "Clashing, high-contrast color combinations inspired by early 90s cyber aesthetics.",
-        ],
-      },
-      {
-        type: "p",
-        text: "The Takeaway: In a digital world completely flooded with content, looking clean is no longer enough to get noticed. The future of graphic design belongs to brave visuals that value raw personality over perfect, safe neatness.",
+        text: "My approach combines curiosity, structure and continuous iteration: learn the context, test the assumptions, build the essentials and improve from real feedback.",
       },
     ],
   },

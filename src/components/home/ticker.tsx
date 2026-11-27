@@ -1,12 +1,12 @@
 // A moving band of service names taken from the site's own service and skill lists.
 // It slides continuously and stops for reduced-motion users (see .ticker-track in globals.css).
 const items = [
-  "Graphic design",
-  "Brand identity",
   "Software development",
-  "Church media",
-  "Digital commerce",
-  "Video editing",
+  "Web applications",
+  "Problem solving",
+  "Digital products",
+  "Computer Science",
+  "Continuous learning",
 ];
 
 export function Ticker() {

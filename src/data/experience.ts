@@ -51,6 +51,6 @@ export const TIMELINE: readonly TimelineItem[] = [
     title: "Kenya Certificate of Secondary Education (KCSE)",
     organization: "Friends School Kamusinga",
     period: "2019 – 2022",
-    details: ["Grade B (plain)"],
+    details: [],
   },
 ];
