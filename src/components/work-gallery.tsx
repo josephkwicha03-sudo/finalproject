@@ -3,46 +3,67 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
-import { WORK } from "@/data/work";
+import { WORK_PROJECTS } from "@/data/work";
 
 export function WorkGallery() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [index, setIndex] = useState(0);
+  const samples = WORK_PROJECTS.flatMap((project) =>
+    project.samples.map((sample) => ({ ...sample, projectTitle: project.title }))
+  );
 
   const open = (i: number) => {
     setIndex(i);
     dialogRef.current?.showModal();
   };
   const close = () => dialogRef.current?.close();
-  const step = (delta: number) => setIndex((i) => (i + delta + WORK.length) % WORK.length);
+  const step = (delta: number) => setIndex((i) => (i + delta + samples.length) % samples.length);
 
-  const current = WORK[index];
+  const current = samples[index];
 
   return (
     <>
-      <ul className="grid gap-6 md:grid-cols-2">
-        {WORK.map((item, i) => (
-          <li key={item.src}>
-            <button
-              type="button"
-              onClick={() => open(i)}
-              aria-label={`Open design work sample ${i + 1} in a larger view`}
-              className="group block w-full overflow-hidden rounded-2xl border border-border bg-card text-left transition-shadow hover:shadow-lg focus-visible:outline-2 focus-visible:outline-ring"
-            >
-              <div className="relative aspect-[4/3] overflow-hidden">
-                <Image
-                  src={item.src}
-                  alt={`Design work sample ${i + 1}`}
-                  fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
-              <p className="px-5 py-4 text-sm font-medium">{item.caption}</p>
-            </button>
-          </li>
+      <div className="space-y-12">
+        {WORK_PROJECTS.map((project) => (
+          <section key={project.title} aria-labelledby={`work-${project.title.replaceAll(" ", "-").toLowerCase()}`}>
+            <header className="mb-5">
+              <h3
+                id={`work-${project.title.replaceAll(" ", "-").toLowerCase()}`}
+                className="font-serif text-2xl font-medium"
+              >
+                {project.title}
+              </h3>
+              <p className="mt-2 text-sm text-muted-foreground">{project.description}</p>
+            </header>
+            <ul className="grid gap-6 md:grid-cols-2">
+              {project.samples.map((item) => {
+                const sampleIndex = samples.findIndex((sample) => sample.src === item.src);
+                return (
+                  <li key={item.src}>
+                    <button
+                      type="button"
+                      onClick={() => open(sampleIndex)}
+                      aria-label={`Open ${item.caption} in a larger view`}
+                      className="group block w-full overflow-hidden rounded-2xl border border-border bg-card text-left transition-shadow hover:shadow-lg focus-visible:outline-2 focus-visible:outline-ring"
+                    >
+                      <div className="relative aspect-[4/3] overflow-hidden">
+                        <Image
+                          src={item.src}
+                          alt={item.caption}
+                          fill
+                          sizes="(min-width: 768px) 50vw, 100vw"
+                          className="object-cover transition-transform duration-500 group-hover:scale-105"
+                        />
+                      </div>
+                      <p className="px-5 py-4 text-sm font-medium">{item.caption}</p>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
         ))}
-      </ul>
+      </div>
 
       <dialog
         ref={dialogRef}
@@ -55,7 +76,7 @@ export function WorkGallery() {
       >
         <div className="flex items-center justify-between gap-4 border-b border-border px-5 py-3">
           <p className="text-sm font-medium">
-            {index + 1} / {WORK.length} · {current.caption}
+            {index + 1} / {samples.length} · {current.projectTitle} — {current.caption}
           </p>
           <button
             type="button"
@@ -71,12 +92,12 @@ export function WorkGallery() {
           <Image
             key={current.src}
             src={current.src}
-            alt={`Design work sample ${index + 1}`}
+            alt={current.caption}
             fill
             sizes="(min-width: 1200px) 1200px, 94vw"
             className="object-contain p-2"
           />
-          {WORK.length > 1 && (
+          {samples.length > 1 && (
             <>
               <button
                 type="button"
