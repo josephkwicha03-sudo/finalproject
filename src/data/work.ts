@@ -22,6 +22,7 @@ export const WORK_PROJECTS: readonly WorkProject[] = [
       { src: "/images/work/p2.jpg", caption: "Event poster" },
       { src: "/images/work/p3.jpg", caption: "Feature poster" },
       { src: "/images/work/p5.jpg", caption: "Publication poster" },
+      { src: "/images/work/soar-mentorship-cohort-01.png", caption: "SOAR Mentorship Program — Cohort 01" },
     ],
   },
 ];
