@@ -22,7 +22,7 @@ export function ProjectsShowcase() {
           <div>
             <h2 id="projects-intro-title" className="font-serif text-3xl font-medium leading-snug md:text-4xl">
               Visual identity and software, <span className="italic text-cta">shaped around real projects</span> for
-              clients, campus events and churches.
+              clients, events and community organizations.
             </h2>
             <dl className="mt-12 flex flex-wrap gap-x-14 gap-y-8">
               <div className="border-l border-cta/40 pl-6">

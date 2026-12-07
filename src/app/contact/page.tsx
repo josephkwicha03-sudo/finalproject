@@ -57,8 +57,8 @@ export default function ContactPage() {
                 Let&apos;s <span className="italic text-cta">talk</span>
               </h2>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-navy/70">
-                Open to conversations about software projects, study and opportunities in Computer Science, and to
-                design commissions for brands, campus events and churches.
+                Open to conversations about software projects, professional opportunities, and design commissions for
+                brands, events and community organizations.
               </p>
               <div className="mt-10">
                 <ContactForm />

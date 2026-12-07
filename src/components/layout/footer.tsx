@@ -50,7 +50,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-white/80">
             <li>{PROFILE.email || "Add your email in src/data/profile.ts"}</li>
             <li>{PROFILE.phone}</li>
-            <li>{PROFILE.degree}</li>
+            <li>Software development and digital design</li>
             <li>{PROFILE.location}</li>
           </ul>
         </div>
@@ -58,7 +58,7 @@ export function Footer() {
         <div>
           <h2 className={headingClass}>Get in touch</h2>
           <p className="mt-4 text-sm text-white/80">
-            Open to conversations about software projects, study and opportunities.
+            Open to conversations about software projects and professional opportunities.
           </p>
           <Link href="/contact" className="mt-4 inline-block text-sm font-semibold text-steel hover:text-steel/80">
             Contact me →

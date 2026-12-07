@@ -9,7 +9,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Experience",
-  description: "Education and professional experience.",
+  description: "Professional experience, skills and digital projects.",
 };
 
 export default function ExperiencePage() {

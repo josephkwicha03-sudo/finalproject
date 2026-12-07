@@ -27,7 +27,7 @@ export function Showreel() {
                 Posters, infographics and <span className="italic text-steel">brand identity</span>
               </h2>
               <p className="text-base leading-relaxed text-white/80 md:text-lg">
-                Visual work for clients, campus events and churches, alongside the software projects I build.
+                Visual work for clients and community events, alongside the software projects I build.
               </p>
               <Link
                 href="/projects"

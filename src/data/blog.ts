@@ -21,7 +21,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       },
       {
         type: "p",
-        text: "My journey is still unfolding through Computer Science studies, independent projects and BayionTech. I am less interested in simply adding features and more interested in building software that feels clear, useful and dependable.",
+        text: "My journey continues through independent projects and BayionTech. I am less interested in simply adding features and more interested in building software that feels clear, useful and dependable.",
       },
     ],
   },

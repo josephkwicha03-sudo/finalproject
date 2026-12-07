@@ -7,7 +7,7 @@ import { PROFILE } from "@/data/profile";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About ${PROFILE.name}, ${PROFILE.degree.toLowerCase()}.`,
+  description: `About ${PROFILE.name}, software developer and founder of BayionTech.`,
 };
 
 export default function AboutPage() {

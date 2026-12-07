@@ -1,6 +1,6 @@
 # Joseph | Computer Science Portfolio
 
-A personal portfolio built with Next.js (App Router), React, TypeScript and Tailwind CSS. It presents my Computer Science degree, projects, experience and skills, with light and dark themes.
+A personal portfolio built with Next.js (App Router), React, TypeScript and Tailwind CSS. It presents my software development work, projects, professional experience and skills, with light and dark themes.
 
 ## Features
 
@@ -28,9 +28,9 @@ npm run type-check
 
 | What | Where |
 | --- | --- |
-| Name, degree, summary, bio, goals, email, links | `src/data/profile.ts` |
+| Name, summary, bio, goals, email, links | `src/data/profile.ts` |
 | Projects | `src/data/projects.ts` |
-| Education and experience | `src/data/experience.ts` |
+| Professional experience | `src/data/experience.ts` |
 | Skills | `src/data/skills.ts` |
 | Site URL and navigation | `src/lib/site.ts` (set `NEXT_PUBLIC_SITE_URL` when deploying) |
 | Colours and theme tokens | `src/app/globals.css` |

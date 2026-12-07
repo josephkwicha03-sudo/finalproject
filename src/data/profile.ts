@@ -3,13 +3,12 @@
 export const PROFILE = {
   name: "Joseph Baya Kwicha",
   photo: "/images/profile.jpg",
-  degree: "Bachelor of Science in Computer Science, Laikipia University",
   tagline: "Software Developer • Founder of BayionTech",
   headline: ["Turning ideas into", "software that works"],
   summary:
     "I build practical digital solutions with clean logic and thoughtful presentation. From early concepts to working products, I turn challenges into useful, memorable experiences.",
   stats: [
-    { value: "2023", label: "Studying Computer Science since" },
+    { value: "Build", label: "Practical software solutions" },
     { value: "Always", label: "Learning, testing and building" },
     { value: "BayionTech", label: "Building ideas into products" },
   ],
@@ -22,17 +21,17 @@ export const PROFILE = {
     heading: "Curious mind. Practical builder.",
     paragraphs: [
       "My focus is software: understanding a problem, shaping a clear solution and building it with care.",
-      "Alongside my Computer Science studies, I explore ideas through BayionTech and real-world projects. I also apply visual design where it adds clarity, while staying primarily focused on software and product development.",
+      "Through BayionTech and real-world projects, I turn ideas into useful digital experiences. I also apply visual design where it adds clarity, while staying primarily focused on software and product development.",
     ],
-    trust: "Computer Science student, Laikipia University",
+    trust: "Software development and digital products",
     highlights: [
       {
         title: "BayionTech",
         text: "Founder of a digital services business offering graphic design, software development and online services.",
       },
       {
-        title: "Church media",
-        text: "Designing posters and infographics for church events, and creating short invitation and sermon-based content.",
+        title: "Event media & promotion",
+        text: "Creating posters, infographics and short promotional videos for events and community projects.",
       },
       {
         title: "Digital commerce",

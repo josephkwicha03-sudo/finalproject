@@ -67,13 +67,16 @@ export function Navbar() {
         <Link
           href="/"
           aria-label={`${PROFILE.name}, home`}
-          className="group relative grid h-12 w-12 place-items-center overflow-hidden rounded-xl border border-steel/60 bg-navy-deep shadow-[0_0_18px_rgba(151,201,210,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:border-steel hover:shadow-[0_0_22px_rgba(151,201,210,0.32)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="group flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          <span aria-hidden className="absolute inset-1 rounded-lg border border-white/10" />
-          <span aria-hidden className="absolute left-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-steel shadow-[0_0_8px_rgba(151,201,210,0.9)]" />
-          <span aria-hidden className="absolute bottom-1.5 right-1.5 h-px w-3 bg-steel/70" />
-          <span className="relative font-mono text-[13px] font-bold tracking-[-0.12em] text-steel">
-            JBK
+          <span className="relative grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-xl border border-steel/60 bg-navy-deep font-mono text-[13px] font-bold tracking-[-0.12em] text-steel shadow-[0_0_18px_rgba(151,201,210,0.18)] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:border-steel group-hover:shadow-[0_0_22px_rgba(151,201,210,0.32)]">
+            <span aria-hidden className="absolute inset-1 rounded-lg border border-white/10" />
+            <span aria-hidden className="absolute left-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-steel shadow-[0_0_8px_rgba(151,201,210,0.9)]" />
+            <span aria-hidden className="absolute bottom-1.5 right-1.5 h-px w-3 bg-steel/70" />
+            <span className="relative">JBK</span>
+          </span>
+          <span className="whitespace-nowrap text-[11px] font-semibold tracking-tight text-white transition-colors group-hover:text-steel sm:text-sm">
+            {PROFILE.name}
           </span>
         </Link>
 

@@ -15,9 +15,9 @@ export const PROJECTS: readonly Project[] = [
     tags: ["Brand identity", "Software development", "Online services"],
   },
   {
-    title: "Church media and content",
+    title: "Event media and content",
     summary:
-      "Posters and infographics for church events, plus short invitation and sermon-based videos created from YouTube sermons.",
+      "Posters, infographics and short promotional videos for events and community projects.",
     tags: ["Adobe Photoshop", "Adobe Premiere Pro", "Video editing"],
   },
   {

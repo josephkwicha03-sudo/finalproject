@@ -9,7 +9,17 @@ import { Parallax } from "@/components/motion/parallax";
 export function Hero() {
   return (
     <section className="-mt-20 relative isolate overflow-hidden bg-navy">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-40 pt-32 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:px-8 md:pb-44 md:pt-44">
+      <Image
+        src="/images/about-hero.png"
+        alt=""
+        fill
+        priority
+        sizes="100vw"
+        className="pointer-events-none object-cover opacity-20 mix-blend-screen"
+      />
+      <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-r from-navy/75 via-navy/65 to-navy/55" />
+
+      <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 px-6 pb-40 pt-32 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:px-8 md:pb-44 md:pt-44">
         <div className="space-y-7 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-4 motion-safe:duration-700">
           <p className="text-sm font-medium uppercase tracking-[0.18em] text-steel">{PROFILE.tagline}</p>
           <h1 className="font-serif text-5xl font-medium leading-[1.08] tracking-tight text-white md:text-6xl lg:text-7xl">

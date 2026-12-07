@@ -30,8 +30,8 @@ export function ExperienceHero() {
             Experience
           </span>
           <h1 className="font-serif text-5xl font-medium leading-[1.08] tracking-tight md:text-6xl">
-            Education and experience,{" "}
-            <span className="italic text-cta">shaped by design and software</span>
+            Building useful digital experiences,{" "}
+            <span className="italic text-cta">through design and software</span>
           </h1>
           <p className="max-w-lg text-base leading-relaxed text-navy/70 md:text-lg">{PROFILE.summary}</p>
 

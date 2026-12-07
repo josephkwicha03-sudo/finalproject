@@ -30,7 +30,7 @@ export default function ProjectsPage() {
         <SectionHeader
           eyebrow="Design work"
           title="Graphic design"
-          description="Posters, infographics and visual identity work for clients and campus events."
+          description="Posters, infographics and visual identity work for clients and events."
         />
         <WorkGallery />
       </Section>

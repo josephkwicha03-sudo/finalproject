@@ -11,7 +11,7 @@ export function ContactSection() {
         id="contact-title"
         eyebrow="Contact"
         title="Let's talk"
-        description="Open to conversations about software projects, study and opportunities in Computer Science."
+        description="Open to conversations about software projects, professional opportunities and collaborations."
       />
       <div className="flex flex-col items-center gap-4">
         {PROFILE.email ? (

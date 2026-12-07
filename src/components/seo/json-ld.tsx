@@ -8,7 +8,6 @@ export function JsonLd() {
     name: PROFILE.name,
     url: SITE.url,
     description: PROFILE.summary,
-    alumniOf: PROFILE.degree,
     sameAs: Object.values(PROFILE.links).filter(Boolean),
   };
   return (

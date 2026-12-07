@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Briefcase, GraduationCap } from "lucide-react";
+import { ArrowRight, Briefcase } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { PROFILE } from "@/data/profile";
 import { SKILLS } from "@/data/skills";
@@ -54,8 +54,7 @@ export function ExperienceSkills() {
   );
 }
 
-// Experience and education as a card grid, with the first card highlighted as in the template.
-// Entries come from src/data/experience.ts, in the same order as before.
+// Professional experience as a card grid, with the first card highlighted.
 export function ExperienceCards() {
   return (
     <section aria-labelledby="experience-cards-title" className="bg-cream px-6 py-20 text-navy md:py-28">
@@ -63,34 +62,29 @@ export function ExperienceCards() {
         <header className="mx-auto mb-14 max-w-2xl text-center">
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.18em] text-cta">Background</p>
           <h2 id="experience-cards-title" className="font-serif text-3xl font-medium leading-tight md:text-5xl">
-            Education and <span className="italic text-cta">experience</span>
+            Professional <span className="italic text-cta">experience</span>
           </h2>
         </header>
 
         <ol className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {TIMELINE.map((item, index) => {
             const highlighted = index === 0;
-            const Icon = item.kind === "education" ? GraduationCap : Briefcase;
             return (
-              <li key={`${item.title}-${item.period}`} className="flex">
+              <li key={item.title} className="flex">
                 <Reveal delay={index * 80} className="flex w-full">
                   <article
                     className={`flex w-full flex-col rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
                       highlighted ? "bg-steel text-navy shadow-xl" : "bg-white shadow-sm ring-1 ring-navy/5"
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-4">
+                    <div className="flex items-center gap-4">
                       <span className="grid h-12 w-12 place-items-center rounded-xl bg-navy text-steel">
-                        <Icon className="h-5 w-5" aria-hidden />
+                        <Briefcase className="h-5 w-5" aria-hidden />
                       </span>
-                      <p className={`text-xs font-medium uppercase tracking-wider ${highlighted ? "text-navy/80" : "text-cta"}`}>
-                        {item.period}
-                      </p>
                     </div>
                     <h3 className="mt-6 font-serif text-xl font-medium leading-snug">{item.title}</h3>
                     <p className={`mt-1 text-sm font-medium ${highlighted ? "text-navy/80" : "text-navy/70"}`}>
                       {item.organization}
-                      <span className="sr-only"> ({item.kind})</span>
                     </p>
                     {item.details.length > 0 && (
                       <ul
@@ -124,8 +118,7 @@ export function ExperienceCta() {
             Let&apos;s talk
           </h2>
           <p className="mt-3 text-base leading-relaxed text-white/75">
-            Open to conversations about software projects, study and opportunities in Computer Science, and to design
-            commissions.
+            Open to conversations about software projects, professional opportunities and design commissions.
           </p>
         </div>
         <Link

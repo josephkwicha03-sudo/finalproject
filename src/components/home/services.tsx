@@ -10,8 +10,8 @@ const services: { icon: LucideIcon; title: string; text: string }[] = [
   },
   {
     icon: Megaphone,
-    title: "Church media",
-    text: "Posters, infographics and short invitation and sermon-based videos for church events.",
+    title: "Event media & promotion",
+    text: "Posters, infographics and short promotional videos for events and community projects.",
   },
   {
     icon: BookOpen,
